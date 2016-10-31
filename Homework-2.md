@@ -3,7 +3,9 @@ _How to Setup tusecurewireless for raspberry pi:_
 
 	**Project Objective:**
 •	To get the raspberry pi connected to tusecurewireless using your Temple accessnet username and password
+
 •	Ability to use raspberry pi for internet-needed programs
+
 •	Continue learning raspberry pi applications
 
 
